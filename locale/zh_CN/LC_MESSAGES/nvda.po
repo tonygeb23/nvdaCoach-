@@ -252,7 +252,6 @@ msgstr "恭喜你！你已完成 NVDA Coach 的第 4 章“浏览模式与网页
 msgid "NVDA Coach — Chapter 4 Complete!"
 msgstr "NVDA Coach —— 第 4 章完成！"
 
-# 按 NVDA 简体中文用户指南和本插件 1.7.0 课程修正为 1 到 9；源字符串仍为 1 through 6。
 #: globalPlugins/nvdaCoach/__init__.py:905
 msgid "You have finished all lessons in Chapter 4. You now know how to navigate any web page using NVDA's browse mode.\n\nCommands you have mastered:\n  H — Jump between headings\n  1 through 6 — Jump to heading levels\n  K — Jump between links\n  F, E, B — Navigate form fields and buttons\n  D — Jump between landmarks\n  L — Jump between lists\n  NVDA+Space — Toggle browse mode and focus mode\n  NVDA+F7 — Open the Elements List\n\nThe practice page in your browser can now be closed.\n\nWhat to do next:\n  Press NVDA+Shift+C to open the lesson picker.\n  Choose Additional Training and Help for more resources.\n  Or press Ctrl+R to repeat any lesson in this chapter."
 msgstr "你已完成第 4 章的所有课程。现在你已经知道如何使用 NVDA 的浏览模式在任意网页上导航。\n\n你已掌握的命令：\n  H —— 在标题之间跳转\n  1 到 9 —— 跳转到对应级别的标题\n  K —— 在链接之间跳转\n  F、E、B —— 在表单字段和按钮之间导航\n  D —— 在路标之间跳转\n  L —— 在列表之间跳转\n  NVDA+空格键 —— 在浏览模式和焦点模式之间切换\n  NVDA+F7 —— 打开元素列表\n\n现在可以关闭浏览器中的练习页面了。\n\n接下来做什么：\n  按 NVDA+Shift+C 打开课程选择器。\n  选择“更多培训与帮助”获取更多资源。\n  或按 Ctrl+R 重做本章的任意一课。"

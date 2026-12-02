@@ -5,17 +5,30 @@ taught step by step — no videos, no PDFs, no switching windows.
 
 Free. GPL v2. By Tony Gebhard, Assistive Technology Instructor.
 
-**Current version:** 1.7.1
+**Current version:** 1.7.2
 
 ## Install
 
-**[Download NVDA Coach v1.7.1](https://github.com/tonygeb23/nvdaCoach-/releases/download/v1.7.1/nvdaCoach-1.7.1.nvda-addon)**
+**[Download NVDA Coach v1.7.2](https://github.com/tonygeb23/nvdaCoach-/releases/download/v1.7.2/nvdaCoach-1.7.2.nvda-addon)**
 — or get it from the NVDA Add-on Store (Tools → Add-on Store).
 
 Open the `.nvda-addon` file; NVDA installs it and asks you to confirm. Then
 press **NVDA+Shift+C**.
 
 Needs NVDA 2024.1 or later. Tested through 2026.3.1.
+
+## What's new in 1.7.2
+
+A translation update, with no change to the English lessons.
+
+- **Russian**, by Valentin Kupriyanov: the whole interface is now in
+  Russian, and the manual covers all eight chapters.
+- **Polish**, by Michał Dziwisz: the ten interface strings still in English
+  are translated, and several lesson hints are corrected.
+- **Simplified Chinese**, by Cary Rowen: a revision of all eight chapters,
+  the manual and the interface.
+- **Traditional Chinese**, by keyang556: all eight chapters, the manual and
+  the interface brought up to date.
 
 ## What's new in 1.7.1
 
@@ -177,8 +190,9 @@ or email [info@tonygebhard.me](mailto:info@tonygebhard.me).
   localization architecture that had been failing silently from the start,
   proposed the internationalization overhaul that made NVDA Coach usable
   worldwide, contributed the complete Russian translation across all six
-  chapters, and caught the missing `nvda.mo` in 1.5 that left Russian speakers
-  reading English. Far beyond translation.
+  chapters, caught the missing `nvda.mo` in 1.5 that left Russian speakers
+  reading English, and in 1.7.2 finished the Russian interface and manual for
+  all eight chapters. Far beyond translation.
 - **Jessica Tegner** — early feedback, feature and lesson requests
 - **John Hess** — corrected the laptop layout gestures in Object Navigation
 - **Brandon Patterson** — corrected the synth settings ring keystrokes
@@ -189,12 +203,13 @@ or email [info@tonygebhard.me](mailto:info@tonygebhard.me).
   the translation
 - **Katsutoshi Tsuji** — Japanese translation, and its revision against the
   1.6.0 corrections
-- **Michał Dziwisz** — Polish translation
+- **Michał Dziwisz** — Polish translation, and in 1.7.2 the rest of the
+  interface and corrections to the lessons
 - **Cary Rowen** ([cary-rowen](https://github.com/cary-rowen)) — Simplified
   Chinese translation: lessons, manual, practice pages and interface, and the
   change that made the practice window titles translatable
 - **keyang556** ([keyang556](https://github.com/keyang556)) — Traditional
-  Chinese translation
+  Chinese translation, and its update to all eight chapters in 1.7.2
 - **Mateo Quintela** — Spanish localization testing and practice text
 - **Chris, Mike, Kevin, Julie, Larry, Jim, McKayla and Skyler** — AT
   specialists, from the April 2026 training sessions

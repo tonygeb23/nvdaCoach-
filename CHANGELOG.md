@@ -1,5 +1,20 @@
 # NVDA Coach — Changelog
 
+## v1.7.2 (2026-12-02)
+
+### Translations
+- **Russian, by Valentin Kupriyanov (sent by email on 29 November).** The 46 interface strings that still showed in English are translated and 12 others are revised, so the whole interface is in Russian. The manual covers all eight chapters and no longer opens with stray markdown text, and the add-on description lists eight chapters. He also approved the Russian drafts of the two chapters added in 1.7.0. Committed as he sent it, with him as the author.
+- **Polish, by Michał Dziwisz (pull requests #26 and #27).** The ten interface strings that still showed in English are translated: the welcome screen, keyboard shortcuts, course completion, the lesson picker and the profile. Lesson corrections: C, not H, opens the Polish Help submenu; choosing Install starts the download; scrolling a braille display shows the next segment of text; and the braille chapter explains that in Polish NVDA 2026.3.1 the selected state and the checkbox type share the abbreviation C H K. The certificate heading is corrected. Both pull requests changed the compiled catalogue, so it was rebuilt from the merged `nvda.po`.
+- **Simplified Chinese, by Cary Rowen (pull request #25).** A revision of all eight chapters, the manual, the practice page, the interface strings and the store description.
+- **Traditional Chinese, by keyang556 (pull request #24).** A revision of all eight chapters, including the two added in 1.7.0, the manual and the interface strings.
+
+### Credit
+- Michał Dziwisz is now named in the Polish manual and as the translator in the Polish catalogue. Valentin Kupriyanov is named as the translator in the Russian catalogue.
+- The Polish and Traditional Chinese manuals no longer say where contributors work. That was removed in every language in August, and the 1.6.0 release brought it back in these two.
+
+### Not verified
+- 1.7.2 has not been run inside NVDA. There is no code change; the automated tests and the add-on checks pass on the source and on the built package. The revised translations were not tried in NVDA in those languages.
+
 ## v1.7.1 (2026-11-23)
 
 ### Translations

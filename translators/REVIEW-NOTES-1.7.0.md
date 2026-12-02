@@ -12,6 +12,12 @@ native speaker.** They need your review before they can be called finished. If
 you would rather translate from the English yourself, do that and replace the
 draft; the English files are the source of truth.
 
+**Status at 1.7.2 (2 December 2026):** the translators for Russian (Valentin
+Kupriyanov), Polish (Michał Dziwisz, a first batch of corrections), Simplified
+Chinese (Cary Rowen) and Traditional Chinese (keyang556) have reviewed these
+drafts. Spanish, Japanese, Brazilian Portuguese and Turkish are still
+unreviewed.
+
 ## How the drafts were made
 
 - Every menu item, tab, button, action, status and setting name was taken from
