@@ -12,6 +12,9 @@
 - Michał Dziwisz is now named in the Polish manual and as the translator in the Polish catalogue. Valentin Kupriyanov is named as the translator in the Russian catalogue.
 - The Polish and Traditional Chinese manuals no longer say where contributors work. That was removed in every language in August, and the 1.6.0 release brought it back in these two.
 
+### Known gap
+- Russian, Polish, Spanish and Turkish still lack four lessons added to English in 1.5.4: Check Your Battery Status, Check Font and Formatting, Change the Audio Output Device, and Control Audio Ducking. Students in those languages have 60 lessons, not 64. The new Russian manual already lists them, so the add-on check warns that it lists more lessons than ship.
+
 ### Not verified
 - 1.7.2 has not been run inside NVDA. There is no code change; the automated tests and the add-on checks pass on the source and on the built package. The revised translations were not tried in NVDA in those languages.
 
