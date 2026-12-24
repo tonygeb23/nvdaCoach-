@@ -4,6 +4,26 @@ Thank you for contributing a translation! This guide covers everything you need 
 
 ---
 
+## Who Looks After Each Language
+
+To correct a translation or help with one, contact the person below. Where there is no GitHub name, email [info@tonygebhard.me](mailto:info@tonygebhard.me) and Tony will pass your message on.
+
+| Language | Code | Translator | How to reach them |
+|---|---|---|---|
+| Arabic | `ar` | Ikrami Ahmed | Email Tony |
+| Chinese (Simplified) | `zh_CN` | Cary Rowen | GitHub: [cary-rowen](https://github.com/cary-rowen) |
+| Chinese (Traditional) | `zh_TW` | keyang556 | GitHub: [keyang556](https://github.com/keyang556) |
+| Japanese | `ja` | Katsutoshi Tsuji | GitHub: [KatsutoshiTsuji](https://github.com/KatsutoshiTsuji) |
+| Polish | `pl` | Michał Dziwisz | GitHub: [michaldziwisz](https://github.com/michaldziwisz) |
+| Portuguese (Brazil) | `pt_BR` | Edson Miranda | GitHub: [Edson-Miranda](https://github.com/Edson-Miranda) |
+| Russian | `ru` | Valentin Kupriyanov | GitHub: [nvda-ru](https://github.com/nvda-ru) |
+| Spanish | `es` | Mateo Quintela | Email Tony |
+| Turkish | `tr` | Umut Korkmaz | GitHub: [piyanistumutkorkmaz](https://github.com/piyanistumutkorkmaz) |
+
+Your language is not here? Email Tony or [open an issue](https://github.com/tonygeb23/nvdaCoach-/issues) and start from the English files.
+
+---
+
 ## What You'll Need
 
 - NVDA installed and running

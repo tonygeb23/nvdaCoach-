@@ -67,687 +67,687 @@ msgstr "Gratulacje! Ukończyłeś wszystkie lekcje w NVDA Coach. Twój certyfika
 msgid "&OK"
 msgstr "&OK"
 
-#: globalPlugins/nvdaCoach/__init__.py:389
+#: globalPlugins/nvdaCoach/__init__.py:394
 msgid "Student"
 msgstr "Uczeń"
 
-#: globalPlugins/nvdaCoach/__init__.py:406
+#: globalPlugins/nvdaCoach/__init__.py:412
 msgid "Instructor:"
 msgstr "Instruktor:"
 
-#: globalPlugins/nvdaCoach/__init__.py:413
+#: globalPlugins/nvdaCoach/__init__.py:419
 msgid "Training Center / Program:"
 msgstr "Ośrodek / program szkoleniowy:"
 
-#: globalPlugins/nvdaCoach/__init__.py:420
+#: globalPlugins/nvdaCoach/__init__.py:426
 msgid "Your dedication and persistence have brought you to this moment. The skills you have learned in NVDA Coach will serve you every day — at work, at home, and everywhere in between. Every expert was once a beginner, and you have proven that with patience and practice, anything is possible. Well done, and welcome to a world of greater independence."
 msgstr "Twoje zaangażowanie i wytrwałość doprowadziły Cię do tego momentu. Umiejętności, których nauczyłeś się w NVDA Coach, będą Ci służyć każdego dnia – w pracy, w domu i wszędzie pomiędzy. Każdy ekspert był kiedyś początkujący, a Ty udowodniłeś, że przy cierpliwości i praktyce wszystko jest możliwe. Dobra robota i witamy w świecie większej niezależności."
 
-#: globalPlugins/nvdaCoach/__init__.py:430
+#: globalPlugins/nvdaCoach/__init__.py:436
 msgid "Certificate of Completion"
 msgstr "Certyfikat ukończenia"
 
-#: globalPlugins/nvdaCoach/__init__.py:432
+#: globalPlugins/nvdaCoach/__init__.py:438
 msgid "This certifies that"
 msgstr "Niniejszym zaświadcza się, że"
 
-#: globalPlugins/nvdaCoach/__init__.py:434
+#: globalPlugins/nvdaCoach/__init__.py:440
 msgid "has successfully completed all lessons in"
 msgstr "pomyślnie ukończył wszystkie lekcje w"
 
-#: globalPlugins/nvdaCoach/__init__.py:436
+#: globalPlugins/nvdaCoach/__init__.py:442
 msgid "Date of Completion"
 msgstr "Data ukończenia"
 
-#: globalPlugins/nvdaCoach/__init__.py:438
+#: globalPlugins/nvdaCoach/__init__.py:444
 msgid "Assistive Technology Instructor"
 msgstr "Instruktor technologii wspomagających"
 
-#: globalPlugins/nvdaCoach/__init__.py:566
+#: globalPlugins/nvdaCoach/__init__.py:573
 msgid "Welcome to NVDA Coach\nCreated by Tony Gebhard, Assistive Technology Instructor\ngithub.com/tonygeb23/nvdaCoach-\n\nBefore you begin, there is one key you should know right now. The Control key, labeled Ctrl, is in the bottom-left corner of your keyboard. Press it once and NVDA stops talking immediately, no matter what it is reading. This is the single most useful key you will ever learn as an NVDA user. You will reach for it dozens of times every day, in every program, at any moment.\n\nNVDA Coach teaches screen reader commands through short, hands-on practice sessions. Each lesson guides you through one command at a time and waits for you to try it before moving on. The program is designed for beginners who already have a basic feel for their keyboard, including letters, numbers, arrow keys, Enter, Escape, and Tab.\n\nIf you are not yet confident with your keyboard, that is completely fine. NVDA has a built-in tool called Input Help. Press NVDA and the number 1 together to turn it on. While Input Help is active, pressing any key tells you what that key does without actually doing it. Press NVDA+1 again to turn it off. You can use Input Help at any time, even during a lesson.\n\nIf you have an assistive technology instructor nearby, let them know you are starting NVDA Coach. They can help you find keys, adjust settings, or answer questions before you begin. If you are working on your own, that is perfectly fine too. NVDA Coach is built to guide you step by step, at your own pace.\n\n--- KEYS AVAILABLE DURING EVERY LESSON ---\n  Enter  —  Confirm you have tried the step and move to the next one.\n  F1  —  Repeat the current instruction.\n  F2  —  Hear a hint. Press again for more hints.\n  F3  —  Skip the current step.\n  Escape  —  Stop the lesson. Press three times to close NVDA Coach.\n\n--- KEYS AVAILABLE ANY TIME IN THIS WINDOW ---\n  F4  —  Open help documentation (press twice within 5 seconds).\n  F5  —  Send feedback by email (press twice within 5 seconds).\n  F6  —  Toggle lesson sounds on or off.\n  F7  —  Open your profile (name, instructor, training center).\n\n--- LESSON NAVIGATION ---\n  Ctrl+N  —  Next lesson  ·  Ctrl+B  —  Previous  ·  Ctrl+R  —  Restart\n\nWhen you are ready to begin, press Tab to find the Start Course button below and press Enter or Space to start the first lesson. You can also press NVDA+Shift+C to open the lesson picker and choose any lesson directly."
 msgstr "Witaj w NVDA Coach\nAutor: Tony Gebhard, instruktor technologii wspomagających\ngithub.com/tonygeb23/nvdaCoach-\n\nNa początek poznaj klawisz Control, oznaczony jako Ctrl. Zwykle znajduje się w lewym dolnym rogu klawiatury. Naciśnij go raz, aby natychmiast przerwać mowę NVDA, niezależnie od tego, co czytnik odczytuje. To jeden z najprzydatniejszych klawiszy w pracy z NVDA. Będziesz go używać dziesiątki razy dziennie, niezależnie od programu.\n\nW NVDA Coach poznasz polecenia czytnika ekranu w krótkich ćwiczeniach. W każdym kroku wypróbujesz jedno polecenie, zanim przejdziesz dalej. Kurs jest dla początkujących, którzy wiedzą już, gdzie znaleźć litery, cyfry, strzałki oraz klawisze Enter, Escape i Tab.\n\nJeśli klawiatura nie jest Ci jeszcze dobrze znana, włącz pomoc klawiatury skrótem NVDA+1. NVDA podpowie, do czego służy naciśnięty klawisz, bez wykonywania polecenia. Naciśnij NVDA+1 ponownie, aby wyłączyć pomoc. Możesz z niej korzystać także podczas lekcji.\n\nJeśli uczysz się z instruktorem technologii wspomagających, powiedz mu, że zaczynasz kurs. Przed rozpoczęciem może pomóc Ci znaleźć klawisze, dobrać ustawienia lub odpowiedzieć na pytania. Możesz też uczyć się samodzielnie, krok po kroku, we własnym tempie.\n\n--- KLAWISZE PODCZAS LEKCJI ---\n  Enter: po wypróbowaniu polecenia przejdź do następnego kroku.\n  F1: powtórz bieżącą instrukcję.\n  F2: posłuchaj podpowiedzi. Naciśnij ponownie, aby usłyszeć kolejną.\n  F3: pomiń bieżący krok.\n  Escape: przerwij lekcję. Aby zamknąć NVDA Coach, naciśnij Escape trzy razy z rzędu.\n\n--- KLAWISZE DOSTĘPNE W TYM OKNIE TAKŻE POZA LEKCJĄ ---\n  F4: otwórz pomoc. Naciśnij dwa razy w ciągu pięciu sekund.\n  F5: otwórz wiadomość e-mail do twórcy. Naciśnij dwa razy w ciągu pięciu sekund.\n  F6: włącz lub wyłącz dźwięki lekcji.\n  F7: otwórz profil (Twoje imię, imię instruktora i ośrodek szkoleniowy).\n\n--- NAWIGACJA PO LEKCJACH ---\n  Ctrl+N: następna lekcja. Ctrl+B: poprzednia lekcja. Ctrl+R: bieżąca lekcja od początku.\n\nAby zacząć, przejdź klawiszem Tab do przycisku „Rozpocznij kurs”. Naciśnij Enter lub spację, aby rozpocząć pierwszą lekcję. Możesz też nacisnąć NVDA+Shift+C, aby otworzyć wybór lekcji i od razu wybrać dowolną lekcję."
 
-#: globalPlugins/nvdaCoach/__init__.py:613
+#: globalPlugins/nvdaCoach/__init__.py:620
 msgid "During a lesson:  Enter — Next Step  ·  F1 Repeat  ·  F2 Hint  ·  F3 Skip  ·  Esc Stop"
 msgstr "Podczas lekcji:  Enter — Następny krok  ·  F1 Powtórz  ·  F2 Podpowiedź  ·  F3 Pomiń  ·  Esc Zatrzymaj"
 
-#: globalPlugins/nvdaCoach/__init__.py:624
+#: globalPlugins/nvdaCoach/__init__.py:631
 msgid "F4 Help  ·  F5 Feedback  ·  F6 Sounds  ·  F7 Profile"
 msgstr "F4 Pomoc  ·  F5 Opinie  ·  F6 Dźwięki  ·  F7 Profil"
 
-#: globalPlugins/nvdaCoach/__init__.py:632
+#: globalPlugins/nvdaCoach/__init__.py:639
 msgid "Next Step  (Enter)"
 msgstr "Następny krok (Enter)"
 
-#: globalPlugins/nvdaCoach/__init__.py:634
+#: globalPlugins/nvdaCoach/__init__.py:641
 msgid "Confirm you have tried the current step and move to the next one."
 msgstr "Potwierdź wykonanie bieżącego kroku i przejdź dalej."
 
-#: globalPlugins/nvdaCoach/__init__.py:643
+#: globalPlugins/nvdaCoach/__init__.py:650
 msgid "Start Course  (Enter)"
 msgstr "Rozpocznij kurs (Enter)"
 
-#: globalPlugins/nvdaCoach/__init__.py:645
+#: globalPlugins/nvdaCoach/__init__.py:652
 msgid "Begin the first lesson of the Getting Started chapter."
 msgstr "Rozpocznij pierwszą lekcję rozdziału Pierwsze kroki."
 
-#: globalPlugins/nvdaCoach/__init__.py:656
+#: globalPlugins/nvdaCoach/__init__.py:663
 msgid "◄ Back  (Ctrl+B)"
 msgstr "◄ Poprzednia lekcja  (Ctrl+B)"
 
-#: globalPlugins/nvdaCoach/__init__.py:657
+#: globalPlugins/nvdaCoach/__init__.py:664
 msgid "↺ Restart  (Ctrl+R)"
 msgstr "↺ Powtórz lekcję  (Ctrl+R)"
 
-#: globalPlugins/nvdaCoach/__init__.py:658
+#: globalPlugins/nvdaCoach/__init__.py:665
 msgid "Next Lesson ►  (Ctrl+N)"
 msgstr "Następna lekcja ►  (Ctrl+N)"
 
-#: globalPlugins/nvdaCoach/__init__.py:659
+#: globalPlugins/nvdaCoach/__init__.py:666
 msgid "Go to the previous lesson in this category."
 msgstr "Przejdź do poprzedniej lekcji w tej kategorii."
 
-#: globalPlugins/nvdaCoach/__init__.py:660
+#: globalPlugins/nvdaCoach/__init__.py:667
 msgid "Restart the current lesson from the beginning."
 msgstr "Powtórz bieżącą lekcję od początku."
 
-#: globalPlugins/nvdaCoach/__init__.py:661
+#: globalPlugins/nvdaCoach/__init__.py:668
 msgid "Go to the next lesson in this category."
 msgstr "Przejdź do następnej lekcji w tej kategorii."
 
-#: globalPlugins/nvdaCoach/__init__.py:673
+#: globalPlugins/nvdaCoach/__init__.py:680
 msgid "Export Certificate of Completion"
 msgstr "Eksportuj certyfikat ukończenia"
 
-#: globalPlugins/nvdaCoach/__init__.py:675
+#: globalPlugins/nvdaCoach/__init__.py:682
 msgid "You have completed every lesson in NVDA Coach. Click to save your certificate of completion to your Downloads folder."
 msgstr "Ukończyłeś wszystkie lekcje w NVDA Coach. Kliknij, aby zapisać certyfikat ukończenia w folderze Pobrane."
 
-#: globalPlugins/nvdaCoach/__init__.py:708
+#: globalPlugins/nvdaCoach/__init__.py:715
 msgid "Step {stepNum} of {stepTotal}"
 msgstr "Krok {stepNum} z {stepTotal}"
 
-#: globalPlugins/nvdaCoach/__init__.py:731
+#: globalPlugins/nvdaCoach/__init__.py:738
 msgid "Congratulations — you have completed every lesson in NVDA Coach! Tab to the Export Certificate of Completion button to save your certificate."
 msgstr "Gratulacje — ukończyłeś wszystkie lekcje w NVDA Coach! Przejdź Tabem do przycisku Eksportuj certyfikat ukończenia, aby zapisać certyfikat."
 
-#: globalPlugins/nvdaCoach/__init__.py:738
+#: globalPlugins/nvdaCoach/__init__.py:745
 msgid "NVDA Coach — Introduction"
 msgstr "NVDA Coach — wprowadzenie"
 
-#: globalPlugins/nvdaCoach/__init__.py:743
+#: globalPlugins/nvdaCoach/__init__.py:750
 msgid "Welcome, {name}, to NVDA Coach"
 msgstr "Witaj, {name}, w NVDA Coach"
 
-#: globalPlugins/nvdaCoach/__init__.py:744
+#: globalPlugins/nvdaCoach/__init__.py:751
 msgid "Welcome, {name}, to NVDA Coach. Use your reading cursor or arrow keys to read this introduction. When you are ready, press Tab to reach the Start Course button and press Enter to begin."
 msgstr "Witamy, {name}, w NVDA Coach. Aby przeczytać to wprowadzenie, użyj kursora do czytania lub klawiszy strzałek. Kiedy będziesz gotowy, naciśnij Tab, aby przejść do przycisku Rozpocznij kurs i naciśnij Enter, aby rozpocząć."
 
-#: globalPlugins/nvdaCoach/__init__.py:750
+#: globalPlugins/nvdaCoach/__init__.py:757
 msgid "Welcome to NVDA Coach"
 msgstr "Witaj w NVDA Coach"
 
-#: globalPlugins/nvdaCoach/__init__.py:751
+#: globalPlugins/nvdaCoach/__init__.py:758
 msgid "Welcome to NVDA Coach. Use your reading cursor or arrow keys to read this introduction. When you are ready, press Tab to reach the Start Course button and press Enter to begin."
 msgstr "Witamy w NVDA Coach. Aby przeczytać to wprowadzenie, użyj kursora do czytania lub klawiszy strzałek. Kiedy będziesz gotowy, naciśnij Tab, aby przejść do przycisku Rozpocznij kurs i naciśnij Enter, aby rozpocząć."
 
-#: globalPlugins/nvdaCoach/__init__.py:757
+#: globalPlugins/nvdaCoach/__init__.py:764
 msgid "Your instructor today is {instructor}. Let them know you are starting — they can help you find keys, adjust settings, or answer questions before you begin."
 msgstr "Twoim dzisiejszym instruktorem jest {instructor}. Poinformuj go, że zaczynasz — może pomóc Ci znaleźć klawisze, dostosować ustawienia lub odpowiedzieć na pytania, zanim zaczniesz."
 
-#: globalPlugins/nvdaCoach/__init__.py:763
+#: globalPlugins/nvdaCoach/__init__.py:770
 msgid "If you have an assistive technology instructor nearby, let them know you are starting NVDA Coach. They can help you find keys, adjust settings, or answer questions before you begin. If you are working on your own, that is perfectly fine too. NVDA Coach is built to guide you step by step, at your own pace."
 msgstr "Jeśli masz w pobliżu instruktora technologii wspomagających, daj mu znać, że rozpoczynasz pracę z NVDA Coach. Pomoże Ci znaleźć klawisze, dostosować ustawienia lub odpowiedzieć na pytania przed rozpoczęciem. Jeśli pracujesz samodzielnie, to żaden problem. NVDA Coach został stworzony, aby poprowadzić Cię krok po kroku, we własnym tempie."
 
-#: globalPlugins/nvdaCoach/__init__.py:771
+#: globalPlugins/nvdaCoach/__init__.py:778
 msgid "Created by Tony Gebhard, Assistive Technology Instructor"
 msgstr "Autor: Tony Gebhard, instruktor technologii wspomagających"
 
-#: globalPlugins/nvdaCoach/__init__.py:773
+#: globalPlugins/nvdaCoach/__init__.py:780
 msgid "Before you begin, there is one key you should know right now. The Control key, labeled Ctrl, is in the bottom-left corner of your keyboard. Press it once and NVDA stops talking immediately, no matter what it is reading. This is the single most useful key you will ever learn as an NVDA user. You will reach for it dozens of times every day, in every program, at any moment.\n\nNVDA Coach teaches screen reader commands through short, hands-on practice sessions. Each lesson guides you through one command at a time and waits for you to try it before moving on. The program is designed for beginners who already have a basic feel for their keyboard, including letters, numbers, arrow keys, Enter, Escape, and Tab.\n\nIf you are not yet confident with your keyboard, that is completely fine. NVDA has a built-in tool called Input Help. Press NVDA and the number 1 together to turn it on. While Input Help is active, pressing any key tells you what that key does without actually doing it. Press NVDA+1 again to turn it off. You can use Input Help at any time, even during a lesson.\n\n"
 msgstr "Zanim zaczniesz, jest jeden klawisz, który powinieneś znać już teraz. Klawisz Control, oznaczony jako Ctrl, znajduje się w lewym dolnym rogu klawiatury. Naciśnij go raz, a NVDA natychmiast przestanie mówić, niezależnie od tego, co czyta. Jest to najbardziej użyteczny klawisz, jakiego kiedykolwiek nauczysz się jako użytkownik NVDA. Sięgniesz po niego dziesiątki razy każdego dnia, w każdym programie, w dowolnym momencie.\n\nNVDA Coach uczy poleceń czytnika ekranu poprzez krótkie, praktyczne sesje ćwiczeń. Każda lekcja prowadzi Cię przez kolejne polecenia i czeka, aż je wypróbujesz, zanim przejdziesz dalej. Program przeznaczony jest dla początkujących, którzy mają już podstawową wiedzę na temat klawiatury, w tym liter, cyfr, klawiszy strzałek, Enter, Escape i Tab.\n\nJeśli nie czujesz się jeszcze pewnie przy klawiaturze, to żaden problem. NVDA ma wbudowane narzędzie o nazwie Pomoc klawiatury. Naciśnij jednocześnie NVDA i cyfrę 1, aby je włączyć. Gdy pomoc klawiatury jest aktywna, naciśnięcie dowolnego klawisza mówi, do czego ten klawisz służy, ale nie wykonuje jego działania. Naciśnij ponownie NVDA+1, aby ją wyłączyć. Z pomocy klawiatury możesz korzystać w dowolnym momencie, nawet podczas lekcji.\n"
 
-#: globalPlugins/nvdaCoach/__init__.py:790
+#: globalPlugins/nvdaCoach/__init__.py:797
 msgid "--- KEYS AVAILABLE DURING EVERY LESSON ---\nThese function keys work at any time while a lesson is open:\n\n  Enter  —  Confirm you have tried the step and move to the next one.\n  F1  —  Repeat the current instruction. Use this whenever you want NVDA to read the step again.\n  F2  —  Hear a hint. If you are not sure what to do, press F2 for a helpful suggestion. Press it again for additional hints.\n  F3  —  Skip the current step and move on. Use this if you cannot complete a step right now and want to continue.\n  Escape  —  Stop the lesson. Press Escape three times to close NVDA Coach.\n\n--- KEYS AVAILABLE ANY TIME IN THIS WINDOW ---\nThese keys work whether a lesson is running or not:\n\n  F4  —  Open the NVDA Coach help documentation in your web browser. Press F4 once to arm it, then press F4 again within five seconds to open.\n  F5  —  Send feedback to the developer by email. Press F5 once to arm it, then press F5 again within five seconds to open.\n  F6  —  Toggle lesson sounds on or off. Press once to silence sounds, press again to restore them.\n  F7  —  Open your profile. Set your name, your instructor's name, and your training center. This information personalizes your lessons and appears on your certificate of completion.\n\n--- LESSON NAVIGATION ---\n  Ctrl+N  —  Move to the next lesson in the current chapter.\n  Ctrl+B  —  Go back to the previous lesson.\n  Ctrl+R  —  Restart the current lesson from the beginning.\n\n"
 msgstr "--- KLAWISZE PODCZAS LEKCJI ---\nTych klawiszy możesz używać, gdy lekcja jest otwarta:\n\n  Enter: po wypróbowaniu polecenia przejdź do następnego kroku.\n  F1: posłuchaj bieżącej instrukcji jeszcze raz.\n  F2: jeśli nie wiesz, co zrobić, posłuchaj podpowiedzi. Naciśnij ponownie, aby usłyszeć kolejną.\n  F3: jeśli nie możesz teraz wykonać ćwiczenia, pomiń ten krok i przejdź dalej.\n  Escape: przerwij lekcję. Aby zamknąć NVDA Coach, naciśnij Escape trzy razy z rzędu.\n\n--- KLAWISZE DOSTĘPNE W TYM OKNIE TAKŻE POZA LEKCJĄ ---\n  F4: otwórz pomoc NVDA Coach w przeglądarce. Naciśnij F4 dwa razy w ciągu pięciu sekund.\n  F5: otwórz wiadomość e-mail do twórcy, aby napisać opinię. Naciśnij F5 dwa razy w ciągu pięciu sekund.\n  F6: włącz lub wyłącz dźwięki lekcji. Ponowne naciśnięcie przywraca poprzednie ustawienie.\n  F7: otwórz profil. Możesz podać swoje imię, imię instruktora i nazwę ośrodka szkoleniowego. Te dane służą do dopasowania treści lekcji i pojawią się na certyfikacie ukończenia.\n\n--- NAWIGACJA PO LEKCJACH ---\n  Ctrl+N: przejdź do następnej lekcji w bieżącym rozdziale.\n  Ctrl+B: wróć do poprzedniej lekcji.\n  Ctrl+R: zacznij bieżącą lekcję od początku.\n\n"
 
-#: globalPlugins/nvdaCoach/__init__.py:817
+#: globalPlugins/nvdaCoach/__init__.py:824
 msgid "When you are ready to begin, press Tab to find the Start Course button below and press Enter or Space to start the first lesson. You can also press NVDA+Shift+C to open the lesson picker and choose any lesson directly."
 msgstr "Kiedy będziesz gotowy, aby rozpocząć, naciśnij Tab, aby znaleźć przycisk Rozpocznij kurs poniżej i naciśnij Enter lub Spację, aby rozpocząć pierwszą lekcję. Możesz także nacisnąć NVDA+Shift+C, aby otworzyć wybór lekcji i bezpośrednio wybrać dowolną lekcję."
 
-#: globalPlugins/nvdaCoach/__init__.py:848
+#: globalPlugins/nvdaCoach/__init__.py:855
 msgid "Ready."
 msgstr "Gotowe."
 
-#: globalPlugins/nvdaCoach/__init__.py:848
+#: globalPlugins/nvdaCoach/__init__.py:855
 msgid "Ready, {name}."
 msgstr "Gotowe, {name}."
 
-#: globalPlugins/nvdaCoach/__init__.py:849
+#: globalPlugins/nvdaCoach/__init__.py:856
 msgid "NVDA Coach — ready"
 msgstr "NVDA Coach — gotowy"
 
-#: globalPlugins/nvdaCoach/__init__.py:856
+#: globalPlugins/nvdaCoach/__init__.py:863
 msgid "--- WHAT TO DO NEXT ---\n  Press NVDA+Shift+C to open the lesson picker and choose a lesson.\n\n--- LESSON NAVIGATION ---\n  Ctrl+N  —  Move to the next lesson in this category.\n  Ctrl+B  —  Go back to the previous lesson.\n  Ctrl+R  —  Restart this lesson from the beginning.\n\nThe Control key (Ctrl) is in the bottom-left corner of your keyboard.\n\n--- NEW TO KEYBOARD NAVIGATION? ---\nUse NVDA Input Help: press NVDA+1 to turn it on, press any key to hear what it does without anything happening, then press NVDA+1 to turn it off.\n\n--- A NOTE FOR INSTRUCTORS AND STUDENTS ---\nIf an instructor is present, this is a great time to ask any questions before the next lesson. If you are working independently, keep going at your own pace. Every step forward counts.\n\n--- QUICK KEYS (available any time in this window) ---\n  F4 — Open help documentation\n  F5 — Send feedback to the developer\n  F6 — Toggle lesson sounds on or off\n  F7 — Set your name and instructor's name"
 msgstr "--- CO ZROBIĆ DALEJ ---\n  Naciśnij NVDA+Shift+C, aby otworzyć wybór lekcji i wybrać lekcję.\n\n--- NAWIGACJA PO LEKCJACH ---\n  Ctrl+N  —  przejdź do następnej lekcji w tej kategorii.\n  Ctrl+B  —  wróć do poprzedniej lekcji.\n  Ctrl+R  —  powtórz bieżącą lekcję od początku.\n\nKlawisz Control (Ctrl) znajduje się w lewym dolnym rogu klawiatury.\n\n--- DOPIERO UCZYSZ SIĘ NAWIGACJI KLAWIATUROWEJ? ---\nUżyj pomocy klawiatury NVDA: naciśnij NVDA+1, aby ją włączyć, naciśnij dowolny klawisz, aby usłyszeć jego działanie bez wykonywania żadnej akcji, a potem naciśnij NVDA+1 ponownie, aby ją wyłączyć.\n\n--- UWAGA DLA INSTRUKTORÓW I UCZNIÓW ---\nJeśli obok jest instruktor, to dobry moment, aby zadać pytania przed następną lekcją. Jeśli pracujesz samodzielnie, idź dalej we własnym tempie. Liczy się każdy krok naprzód.\n\n--- SZYBKIE KLAWISZE (DOSTĘPNE W TYM OKNIE ZAWSZE) ---\n  F4  —  otwórz dokumentację pomocy\n  F5  —  wyślij opinię do twórcy\n  F6  —  włącz lub wyłącz dźwięki lekcji\n  F7  —  ustaw swoje imię i imię instruktora"
 
-#: globalPlugins/nvdaCoach/__init__.py:883
+#: globalPlugins/nvdaCoach/__init__.py:890
 msgid "Congratulations, {name} — Browse Mode and Web Navigation Complete!"
 msgstr "Gratulacje, {name} – tryb przeglądania i nawigacja internetowa zostały ukończone!"
 
-#: globalPlugins/nvdaCoach/__init__.py:885
+#: globalPlugins/nvdaCoach/__init__.py:892
 msgid "Congratulations — Browse Mode and Web Navigation Complete!"
 msgstr "Gratulacje — tryb przeglądania i nawigacja internetowa zostały ukończone!"
 
-#: globalPlugins/nvdaCoach/__init__.py:888
+#: globalPlugins/nvdaCoach/__init__.py:895
 msgid "Congratulations, {name}! You have completed Browse Mode and Web Navigation, Chapter 4 of NVDA Coach. The practice page in your browser can now be closed. Press NVDA+Shift+C to continue to additional training resources."
 msgstr "Gratulacje, {name}! Ukończyłeś tryb przeglądania i nawigację internetową, rozdział 4 NVDA Coach. Stronę ćwiczeń w Twojej przeglądarce można teraz zamknąć. Naciśnij NVDA+Shift+C, aby przejść do dodatkowych zasobów szkoleniowych."
 
-#: globalPlugins/nvdaCoach/__init__.py:893
+#: globalPlugins/nvdaCoach/__init__.py:900
 msgid "Congratulations! You have completed Browse Mode and Web Navigation, Chapter 4 of NVDA Coach. The practice page in your browser can now be closed. Press NVDA+Shift+C to continue to additional training resources."
 msgstr "Gratulacje! Ukończyłeś tryb przeglądania i nawigację internetową, rozdział 4 NVDA Coach. Stronę ćwiczeń w Twojej przeglądarce można teraz zamknąć. Naciśnij NVDA+Shift+C, aby przejść do dodatkowych zasobów szkoleniowych."
 
-#: globalPlugins/nvdaCoach/__init__.py:898
+#: globalPlugins/nvdaCoach/__init__.py:905
 msgid "NVDA Coach — Chapter 4 Complete!"
 msgstr "NVDA Coach - rozdział 4 ukończony!"
 
-#: globalPlugins/nvdaCoach/__init__.py:905
+#: globalPlugins/nvdaCoach/__init__.py:912
 msgid "You have finished all lessons in Chapter 4. You now know how to navigate any web page using NVDA's browse mode.\n\nCommands you have mastered:\n  H — Jump between headings\n  1 through 6 — Jump to heading levels\n  K — Jump between links\n  F, E, B — Navigate form fields and buttons\n  D — Jump between landmarks\n  L — Jump between lists\n  NVDA+Space — Toggle browse mode and focus mode\n  NVDA+F7 — Open the Elements List\n\nThe practice page in your browser can now be closed.\n\nWhat to do next:\n  Press NVDA+Shift+C to open the lesson picker.\n  Choose Additional Training and Help for more resources.\n  Or press Ctrl+R to repeat any lesson in this chapter."
 msgstr "Ukończyłeś wszystkie lekcje z rozdziału 4. Teraz wiesz, jak poruszać się po dowolnej stronie internetowej przy użyciu trybu przeglądania NVDA.\n\nPolecenia, które opanowałeś:\n  H - przechodzenie między nagłówkami\n  1 do 6 - przechodzenie do nagłówków wybranego poziomu\n  K - przechodzenie między linkami\n  F, E, B - nawigacja po polach formularzy i przyciskach\n  D - przechodzenie między punktami orientacyjnymi\n  L - przechodzenie między listami\n  NVDA+spacja - przełączanie między trybem przeglądania a trybem formularza\n  NVDA+F7 - otwieranie Listy elementów\n\nStronę ćwiczeniową w przeglądarce można już zamknąć.\n\nCo dalej:\n  Naciśnij NVDA+Shift+C, aby otworzyć wybór lekcji.\n  Wybierz Dodatkowe materiały i pomoc, aby uzyskać więcej zasobów.\n  Albo naciśnij Ctrl+R, aby powtórzyć dowolną lekcję z tego rozdziału."
 
-#: globalPlugins/nvdaCoach/__init__.py:934
+#: globalPlugins/nvdaCoach/__init__.py:941
 msgid "Congratulations, {name} — You Have Completed NVDA Coach!"
 msgstr "Gratulacje, {name} - ukończyłeś NVDA Coach!"
 
-#: globalPlugins/nvdaCoach/__init__.py:936
+#: globalPlugins/nvdaCoach/__init__.py:943
 msgid "Congratulations — You Have Completed NVDA Coach!"
 msgstr "Gratulacje - ukończyłeś NVDA Coach!"
 
-#: globalPlugins/nvdaCoach/__init__.py:939
+#: globalPlugins/nvdaCoach/__init__.py:946
 msgid "Congratulations, {name}! You have finished every lesson in NVDA Coach. This is a tremendous achievement. Tab to the Export Certificate of Completion button to save your certificate."
 msgstr "Gratulacje, {name}! Ukończyłeś każdą lekcję w NVDA Coach. To ogromne osiągnięcie. Przejdź Tabem do przycisku Eksportuj certyfikat ukończenia, aby zapisać certyfikat."
 
-#: globalPlugins/nvdaCoach/__init__.py:943
+#: globalPlugins/nvdaCoach/__init__.py:950
 msgid "Congratulations! You have finished every lesson in NVDA Coach. This is a tremendous achievement. Tab to the Export Certificate of Completion button to save your certificate."
 msgstr "Gratulacje! Ukończyłeś każdą lekcję w NVDA Coach. To ogromne osiągnięcie. Przejdź Tabem do przycisku Eksportuj certyfikat ukończenia, aby zapisać certyfikat."
 
-#: globalPlugins/nvdaCoach/__init__.py:949
+#: globalPlugins/nvdaCoach/__init__.py:956
 msgid "Instructor: {instructor}"
 msgstr "Instruktor: {instructor}"
 
-#: globalPlugins/nvdaCoach/__init__.py:953
+#: globalPlugins/nvdaCoach/__init__.py:960
 msgid "Training Program: {center}"
 msgstr "Program szkoleniowy: {center}"
 
-#: globalPlugins/nvdaCoach/__init__.py:975
+#: globalPlugins/nvdaCoach/__init__.py:982
 msgid "--- WHAT YOU HAVE LEARNED ---"
 msgstr "--- CZEGO SIĘ NAUCZYŁEŚ ---"
 
-#: globalPlugins/nvdaCoach/__init__.py:979
+#: globalPlugins/nvdaCoach/__init__.py:986
 msgid "Chapter {number}: {title}"
 msgstr "Rozdział {number}: {title}"
 
-#: globalPlugins/nvdaCoach/__init__.py:983
+#: globalPlugins/nvdaCoach/__init__.py:990
 msgid "--- YOUR CERTIFICATE OF COMPLETION ---\nTab to the Export Certificate button below and press Enter.\nYour certificate will open in your web browser.\n\nTo save or print your certificate:\n  1. In your browser, press Ctrl+S to save the page, or press Ctrl+P to print it.\n  2. To print to PDF, choose 'Save as PDF' or 'Microsoft Print to PDF' as your printer.\n  3. A copy is also saved automatically to your Downloads folder."
 msgstr "--- TWÓJ CERTYFIKAT UKOŃCZENIA ---\nPrzejdź tabulatorem do przycisku Eksportuj certyfikat poniżej i naciśnij Enter.\nTwój certyfikat otworzy się w Twojej przeglądarce internetowej.\n\nAby zapisać lub wydrukować certyfikat:\n  1. W przeglądarce naciśnij Ctrl+S, aby zapisać stronę lub naciśnij Ctrl+P, aby ją wydrukować.\n  2. Aby wydrukować do pliku PDF, wybierz opcję „Zapisz jako PDF” lub „Microsoft Print to PDF” jako drukarkę.\n  3. Kopia zostanie również automatycznie zapisana w folderze Pobrane."
 
-#: globalPlugins/nvdaCoach/__init__.py:996
+#: globalPlugins/nvdaCoach/__init__.py:1003
 msgid "NVDA Coach — Course Complete!"
 msgstr "NVDA Coach - kurs ukończony!"
 
-#: globalPlugins/nvdaCoach/__init__.py:1017
+#: globalPlugins/nvdaCoach/__init__.py:1024
 msgid "Welcome back, {name} — NVDA Coach Complete!"
 msgstr "Witaj ponownie, {name}. Kurs NVDA Coach ukończony!"
 
-#: globalPlugins/nvdaCoach/__init__.py:1019
+#: globalPlugins/nvdaCoach/__init__.py:1026
 msgid "Welcome back — NVDA Coach Complete!"
 msgstr "Witaj ponownie. Kurs NVDA Coach ukończony!"
 
-#: globalPlugins/nvdaCoach/__init__.py:1022
+#: globalPlugins/nvdaCoach/__init__.py:1029
 msgid "Welcome back, {name}. You have already completed every lesson in NVDA Coach. Your certificate is available below."
 msgstr "Witaj ponownie, {name}. Wszystkie wymagane lekcje NVDA Coach masz już za sobą. Poniżej znajdziesz certyfikat."
 
-#: globalPlugins/nvdaCoach/__init__.py:1025
+#: globalPlugins/nvdaCoach/__init__.py:1032
 msgid "Welcome back. You have already completed every lesson in NVDA Coach. Your certificate is available below."
 msgstr "Witaj ponownie. Wszystkie wymagane lekcje NVDA Coach masz już za sobą. Poniżej znajdziesz certyfikat."
 
-#: globalPlugins/nvdaCoach/__init__.py:1031
+#: globalPlugins/nvdaCoach/__init__.py:1038
 msgid "You have completed NVDA Coach. Your progress is saved and your certificate of completion is ready.\n\n--- YOUR CERTIFICATE ---\nTab to the Export Certificate of Completion button below and press Enter to open your certificate in your web browser. A copy is also saved to your Downloads folder automatically.\n\n--- CONTINUE LEARNING ---\nPress NVDA+Shift+C to open the lesson picker. You can revisit any lesson at any time to review commands and practice.\n\n--- LESSON NAVIGATION ---\n  Ctrl+N  —  Next lesson in the current category\n  Ctrl+B  —  Previous lesson\n  Ctrl+R  —  Restart the current lesson\n\n--- QUICK KEYS ---\n  F4 — Open help documentation\n  F5 — Send feedback to the developer\n  F6 — Toggle lesson sounds on or off\n  F7 — Update your profile (name, instructor, training center)"
 msgstr "Kurs NVDA Coach ukończony. Twoje postępy są zapisane, a certyfikat ukończenia jest gotowy.\n\n--- TWÓJ CERTYFIKAT ---\nPrzejdź klawiszem Tab do przycisku „Eksportuj certyfikat ukończenia” i naciśnij Enter, aby otworzyć certyfikat w przeglądarce. Kopia zapisze się automatycznie w folderze Pobrane.\n\n--- DALSZA NAUKA ---\nNaciśnij NVDA+Shift+C, aby otworzyć wybór lekcji. W każdej chwili możesz wrócić do dowolnej lekcji, aby przypomnieć sobie polecenia i poćwiczyć.\n\n--- NAWIGACJA PO LEKCJACH ---\n  Ctrl+N: następna lekcja w bieżącym rozdziale.\n  Ctrl+B: poprzednia lekcja.\n  Ctrl+R: bieżąca lekcja od początku.\n\n--- SKRÓTY ---\n  F4: otwórz pomoc. Naciśnij dwa razy w ciągu pięciu sekund.\n  F5: otwórz wiadomość e-mail do twórcy, aby napisać opinię. Naciśnij dwa razy w ciągu pięciu sekund.\n  F6: włącz lub wyłącz dźwięki lekcji.\n  F7: uaktualnij profil (Twoje imię, imię instruktora i ośrodek szkoleniowy)."
 
-#: globalPlugins/nvdaCoach/__init__.py:1071
+#: globalPlugins/nvdaCoach/__init__.py:1078
 msgid "Lesson stopped.\n\nPress Escape two more times to close NVDA Coach.\nOr press NVDA+Shift+C to start another lesson."
 msgstr "Lekcja zatrzymana.\n\nNaciśnij klawisz Escape jeszcze dwa razy, aby zamknąć NVDA Coach.\nLub naciśnij NVDA+Shift+C, aby rozpocząć kolejną lekcję."
 
-#: globalPlugins/nvdaCoach/__init__.py:1096
+#: globalPlugins/nvdaCoach/__init__.py:1103
 msgid "Opening NVDA Coach help documentation in your web browser."
 msgstr "Otwieranie dokumentacji pomocy NVDA Coach w przeglądarce internetowej."
 
-#: globalPlugins/nvdaCoach/__init__.py:1099
+#: globalPlugins/nvdaCoach/__init__.py:1106
 msgid "If you wish to view the NVDA Coach help documentation, press F4 once more."
 msgstr "Jeśli chcesz przejrzeć dokumentację pomocy NVDA Coach, naciśnij jeszcze raz F4."
 
-#: globalPlugins/nvdaCoach/__init__.py:1119
+#: globalPlugins/nvdaCoach/__init__.py:1126
 msgid "Opening a feedback email to the developer."
 msgstr "Otwieranie wiadomości e-mail z opinią do twórcy."
 
-#: globalPlugins/nvdaCoach/__init__.py:1122
+#: globalPlugins/nvdaCoach/__init__.py:1129
 msgid "Press F5 once more to open a feedback email to the developer."
 msgstr "Naciśnij F5 jeszcze raz, aby otworzyć wiadomość e-mail z opinią do twórcy."
 
-#: globalPlugins/nvdaCoach/__init__.py:1136
+#: globalPlugins/nvdaCoach/__init__.py:1143
 msgid "Sounds enabled."
 msgstr "Dźwięki włączone."
 
-#: globalPlugins/nvdaCoach/__init__.py:1138
+#: globalPlugins/nvdaCoach/__init__.py:1145
 msgid "Sounds disabled."
 msgstr "Dźwięki wyłączone."
 
-#: globalPlugins/nvdaCoach/__init__.py:1270
+#: globalPlugins/nvdaCoach/__init__.py:1277
 msgid "Press Escape two more times to close NVDA Coach."
 msgstr "Naciśnij Escape jeszcze dwa razy, aby zamknąć NVDA Coach."
 
-#: globalPlugins/nvdaCoach/__init__.py:1273
+#: globalPlugins/nvdaCoach/__init__.py:1280
 msgid "Or press NVDA+Shift+C to start a lesson."
 msgstr "Lub naciśnij NVDA+Shift+C, aby rozpocząć lekcję."
 
-#: globalPlugins/nvdaCoach/__init__.py:1277
+#: globalPlugins/nvdaCoach/__init__.py:1284
 msgid "Press Escape one more time to close NVDA Coach."
 msgstr "Naciśnij Escape jeszcze raz, aby zamknąć NVDA Coach."
 
-#: globalPlugins/nvdaCoach/__init__.py:1333
+#: globalPlugins/nvdaCoach/__init__.py:1340
 msgid "NVDA Coach — Practice Area"
 msgstr "NVDA Coach — obszar ćwiczeń"
 
-#: globalPlugins/nvdaCoach/__init__.py:1362
+#: globalPlugins/nvdaCoach/__init__.py:1369
 msgid "Practice Area"
 msgstr "Obszar ćwiczeń"
 
-#: globalPlugins/nvdaCoach/__init__.py:1363
+#: globalPlugins/nvdaCoach/__init__.py:1370
 msgid "NVDA Coach — Practice: {title}"
 msgstr "NVDA Coach — ćwiczenie: {title}"
 
-#: globalPlugins/nvdaCoach/__init__.py:1416
+#: globalPlugins/nvdaCoach/__init__.py:1423
 msgid "When you are done, press NVDA+Shift+C to return to the Coach window, then press Enter or Next Step to continue."
 msgstr "Kiedy skończysz, naciśnij NVDA+Shift+C, aby wrócić do okna NVDA Coach, a następnie naciśnij Enter albo Następny krok, aby kontynuować."
 
-#: globalPlugins/nvdaCoach/__init__.py:1430
+#: globalPlugins/nvdaCoach/__init__.py:1437
 msgid "Tab Navigation Practice Form"
 msgstr "Ćwiczeniowy formularz nawigacji klawiszem Tab"
 
-#: globalPlugins/nvdaCoach/__init__.py:1431
+#: globalPlugins/nvdaCoach/__init__.py:1438
 msgid "Press Tab to move forward through these controls. Press Shift+Tab to move backward. NVDA announces each control as you land on it."
 msgstr "Naciśnij klawisz Tab, aby przejść dalej między tymi elementami sterującymi. Naciśnij Shift+Tab, aby przejść do tyłu. NVDA ogłasza każdą kontrolkę, gdy się na niej znajdziesz."
 
-#: globalPlugins/nvdaCoach/__init__.py:1441
+#: globalPlugins/nvdaCoach/__init__.py:1448
 msgid "First name:"
 msgstr "Imię:"
 
-#: globalPlugins/nvdaCoach/__init__.py:1441
+#: globalPlugins/nvdaCoach/__init__.py:1448
 msgid "First name"
 msgstr "Imię"
 
-#: globalPlugins/nvdaCoach/__init__.py:1442
+#: globalPlugins/nvdaCoach/__init__.py:1449
 msgid "Last name:"
 msgstr "Nazwisko:"
 
-#: globalPlugins/nvdaCoach/__init__.py:1442
+#: globalPlugins/nvdaCoach/__init__.py:1449
 msgid "Last name"
 msgstr "Nazwisko"
 
-#: globalPlugins/nvdaCoach/__init__.py:1443
+#: globalPlugins/nvdaCoach/__init__.py:1450
 msgid "Email address:"
 msgstr "Adres e-mail:"
 
-#: globalPlugins/nvdaCoach/__init__.py:1443
+#: globalPlugins/nvdaCoach/__init__.py:1450
 msgid "Email address"
 msgstr "Adres e-mail"
 
-#: globalPlugins/nvdaCoach/__init__.py:1454
+#: globalPlugins/nvdaCoach/__init__.py:1461
 msgid "Subscribe to the NVDA Coach newsletter"
 msgstr "Zapisz się do newslettera NVDA Coach"
 
-#: globalPlugins/nvdaCoach/__init__.py:1459
+#: globalPlugins/nvdaCoach/__init__.py:1466
 msgid "Preferred contact method"
 msgstr "Preferowana metoda kontaktu"
 
-#: globalPlugins/nvdaCoach/__init__.py:1460
+#: globalPlugins/nvdaCoach/__init__.py:1467
 msgid "Email"
 msgstr "E-mail"
 
-#: globalPlugins/nvdaCoach/__init__.py:1460
+#: globalPlugins/nvdaCoach/__init__.py:1467
 msgid "Phone"
 msgstr "Telefon"
 
-#: globalPlugins/nvdaCoach/__init__.py:1460
+#: globalPlugins/nvdaCoach/__init__.py:1467
 msgid "No preference"
 msgstr "Bez preferencji"
 
-#: globalPlugins/nvdaCoach/__init__.py:1468
+#: globalPlugins/nvdaCoach/__init__.py:1475
 msgid "Country:"
 msgstr "Kraj:"
 
-#: globalPlugins/nvdaCoach/__init__.py:1473
+#: globalPlugins/nvdaCoach/__init__.py:1480
 msgid "United States"
 msgstr "Stany Zjednoczone"
 
-#: globalPlugins/nvdaCoach/__init__.py:1473
+#: globalPlugins/nvdaCoach/__init__.py:1480
 msgid "Japan"
 msgstr "Japonia"
 
-#: globalPlugins/nvdaCoach/__init__.py:1473
+#: globalPlugins/nvdaCoach/__init__.py:1480
 msgid "Canada"
 msgstr "Kanada"
 
-#: globalPlugins/nvdaCoach/__init__.py:1473
+#: globalPlugins/nvdaCoach/__init__.py:1480
 msgid "United Kingdom"
 msgstr "Wielka Brytania"
 
-#: globalPlugins/nvdaCoach/__init__.py:1473
+#: globalPlugins/nvdaCoach/__init__.py:1480
 msgid "Australia"
 msgstr "Australia"
 
-#: globalPlugins/nvdaCoach/__init__.py:1473
+#: globalPlugins/nvdaCoach/__init__.py:1480
 msgid "Other"
 msgstr "Inne"
 
-#: globalPlugins/nvdaCoach/__init__.py:1478
+#: globalPlugins/nvdaCoach/__init__.py:1485
 msgid "Submit form"
 msgstr "Prześlij formularz"
 
-#: globalPlugins/nvdaCoach/__init__.py:1479
+#: globalPlugins/nvdaCoach/__init__.py:1486
 msgid "Cancel"
 msgstr "Anuluj"
 
-#: globalPlugins/nvdaCoach/__init__.py:1486
+#: globalPlugins/nvdaCoach/__init__.py:1493
 msgid "Form submitted. In a real form, this would send your information."
 msgstr "Formularz został przesłany. W prawdziwym formularzu Twoje dane zostałyby wysłane."
 
-#: globalPlugins/nvdaCoach/__init__.py:1489
+#: globalPlugins/nvdaCoach/__init__.py:1496
 msgid "Cancelled. The form was not submitted."
 msgstr "Anulowano. Formularz nie został przesłany."
 
-#: globalPlugins/nvdaCoach/__init__.py:1492
+#: globalPlugins/nvdaCoach/__init__.py:1499
 msgid "Subscribed to newsletter."
 msgstr "Zapisano do newslettera."
 
-#: globalPlugins/nvdaCoach/__init__.py:1492
+#: globalPlugins/nvdaCoach/__init__.py:1499
 msgid "Unsubscribed."
 msgstr "Wypisano z newslettera."
 
-#: globalPlugins/nvdaCoach/__init__.py:1498
+#: globalPlugins/nvdaCoach/__init__.py:1505
 msgid "Activating Controls Practice"
 msgstr "Ćwiczenie aktywowania kontrolek"
 
-#: globalPlugins/nvdaCoach/__init__.py:1499
+#: globalPlugins/nvdaCoach/__init__.py:1506
 msgid "Tab to a control and activate it. Press Space to check or uncheck a checkbox. Press Enter to activate a button."
 msgstr "Przejdź klawiszem Tab do kontrolki i aktywuj ją. Naciśnij spację, aby zaznaczyć lub odznaczyć pole wyboru. Naciśnij Enter, aby aktywować przycisk."
 
-#: globalPlugins/nvdaCoach/__init__.py:1507
+#: globalPlugins/nvdaCoach/__init__.py:1514
 msgid "Checkboxes — press Space to toggle:"
 msgstr "Pola wyboru — naciśnij spację, aby zmienić stan:"
 
-#: globalPlugins/nvdaCoach/__init__.py:1510
+#: globalPlugins/nvdaCoach/__init__.py:1517
 msgid "Enable screen reader tips"
 msgstr "Włącz wskazówki dotyczące czytnika ekranu"
 
-#: globalPlugins/nvdaCoach/__init__.py:1511
+#: globalPlugins/nvdaCoach/__init__.py:1518
 msgid "Show practice hints during lessons"
 msgstr "Pokazuj podpowiedzi podczas lekcji"
 
-#: globalPlugins/nvdaCoach/__init__.py:1512
+#: globalPlugins/nvdaCoach/__init__.py:1519
 msgid "Open Coach window automatically on startup"
 msgstr "Otwieraj okno NVDA Coach automatycznie przy uruchamianiu"
 
-#: globalPlugins/nvdaCoach/__init__.py:1517
+#: globalPlugins/nvdaCoach/__init__.py:1524
 msgid "Buttons — press Enter to activate:"
 msgstr "Przyciski — naciśnij Enter, aby aktywować:"
 
-#: globalPlugins/nvdaCoach/__init__.py:1520
+#: globalPlugins/nvdaCoach/__init__.py:1527
 msgid "Play a beep sound"
 msgstr "Odtwórz sygnał dźwiękowy"
 
-#: globalPlugins/nvdaCoach/__init__.py:1521
+#: globalPlugins/nvdaCoach/__init__.py:1528
 msgid "Say hello"
 msgstr "Powiedz cześć"
 
-#: globalPlugins/nvdaCoach/__init__.py:1522
+#: globalPlugins/nvdaCoach/__init__.py:1529
 msgid "Show keyboard tip"
 msgstr "Pokaż wskazówkę klawiaturową"
 
-#: globalPlugins/nvdaCoach/__init__.py:1528
+#: globalPlugins/nvdaCoach/__init__.py:1535
 msgid "Screen reader tips enabled."
 msgstr "Wskazówki dotyczące czytnika ekranu włączone."
 
-#: globalPlugins/nvdaCoach/__init__.py:1529
+#: globalPlugins/nvdaCoach/__init__.py:1536
 msgid "Screen reader tips disabled."
 msgstr "Wskazówki dotyczące czytnika ekranu wyłączone."
 
-#: globalPlugins/nvdaCoach/__init__.py:1532
+#: globalPlugins/nvdaCoach/__init__.py:1539
 msgid "Practice hints on."
 msgstr "Podpowiedzi ćwiczeniowe włączone."
 
-#: globalPlugins/nvdaCoach/__init__.py:1532
+#: globalPlugins/nvdaCoach/__init__.py:1539
 msgid "Practice hints off."
 msgstr "Podpowiedzi ćwiczeniowe wyłączone."
 
-#: globalPlugins/nvdaCoach/__init__.py:1535
+#: globalPlugins/nvdaCoach/__init__.py:1542
 msgid "Auto-start enabled."
 msgstr "Automatyczne uruchamianie włączone."
 
-#: globalPlugins/nvdaCoach/__init__.py:1535
+#: globalPlugins/nvdaCoach/__init__.py:1542
 msgid "Auto-start disabled."
 msgstr "Automatyczne uruchamianie wyłączone."
 
-#: globalPlugins/nvdaCoach/__init__.py:1540
+#: globalPlugins/nvdaCoach/__init__.py:1547
 msgid "Beep! You activated the button."
 msgstr "Sygnał dźwiękowy. Przycisk został aktywowany."
 
-#: globalPlugins/nvdaCoach/__init__.py:1544
+#: globalPlugins/nvdaCoach/__init__.py:1551
 msgid "Hello! You just activated a button. Great work."
 msgstr "Cześć! Właśnie aktywowano przycisk. Dobra robota."
 
-#: globalPlugins/nvdaCoach/__init__.py:1546
+#: globalPlugins/nvdaCoach/__init__.py:1553
 msgid "Tip: Tab moves between controls. Enter activates buttons. Space checks or unchecks checkboxes."
 msgstr "Wskazówka: Tab przechodzi między kontrolkami. Enter aktywuje przyciski. Spacja zaznacza lub odznacza pola wyboru."
 
-#: globalPlugins/nvdaCoach/__init__.py:1554
+#: globalPlugins/nvdaCoach/__init__.py:1561
 msgid "Find Your Focus — Practice Login Form"
 msgstr "Sprawdź fokus — formularz logowania do ćwiczeń"
 
-#: globalPlugins/nvdaCoach/__init__.py:1555
+#: globalPlugins/nvdaCoach/__init__.py:1562
 msgid "Tab around this form. When you land on a control, press NVDA+Tab to hear its name, type, and current state."
 msgstr "Przechodź po tym formularzu klawiszem Tab. Gdy znajdziesz się na kontrolce, naciśnij NVDA+Tab, aby usłyszeć jej nazwę, typ i bieżący stan."
 
-#: globalPlugins/nvdaCoach/__init__.py:1563
+#: globalPlugins/nvdaCoach/__init__.py:1570
 msgid "Username:"
 msgstr "Nazwa użytkownika:"
 
-#: globalPlugins/nvdaCoach/__init__.py:1565
+#: globalPlugins/nvdaCoach/__init__.py:1572
 msgid "Username"
 msgstr "Nazwa użytkownika"
 
-#: globalPlugins/nvdaCoach/__init__.py:1567
+#: globalPlugins/nvdaCoach/__init__.py:1574
 msgid "Password:"
 msgstr "Hasło:"
 
-#: globalPlugins/nvdaCoach/__init__.py:1569
+#: globalPlugins/nvdaCoach/__init__.py:1576
 msgid "Password"
 msgstr "Hasło"
 
-#: globalPlugins/nvdaCoach/__init__.py:1573
+#: globalPlugins/nvdaCoach/__init__.py:1580
 msgid "Remember me on this computer"
 msgstr "Zapamiętaj mnie na tym komputerze"
 
-#: globalPlugins/nvdaCoach/__init__.py:1577
+#: globalPlugins/nvdaCoach/__init__.py:1584
 msgid "Sign in"
 msgstr "Zaloguj się"
 
-#: globalPlugins/nvdaCoach/__init__.py:1577
+#: globalPlugins/nvdaCoach/__init__.py:1584
 msgid "Sign in activated. In a real application, this would log you in."
 msgstr "Aktywowano przycisk Zaloguj się. W prawdziwej aplikacji spowodowałoby to zalogowanie."
 
-#: globalPlugins/nvdaCoach/__init__.py:1578
+#: globalPlugins/nvdaCoach/__init__.py:1585
 msgid "Create account"
 msgstr "Utwórz konto"
 
-#: globalPlugins/nvdaCoach/__init__.py:1578
+#: globalPlugins/nvdaCoach/__init__.py:1585
 msgid "Create account activated. This would open a registration form."
 msgstr "Aktywowano przycisk Utwórz konto. Otworzyłoby to formularz rejestracji."
 
-#: globalPlugins/nvdaCoach/__init__.py:1579
+#: globalPlugins/nvdaCoach/__init__.py:1586
 msgid "Forgot your password?"
 msgstr "Nie pamiętasz hasła?"
 
-#: globalPlugins/nvdaCoach/__init__.py:1579
+#: globalPlugins/nvdaCoach/__init__.py:1586
 msgid "Password reset activated. A reset link would be sent."
 msgstr "Aktywowano reset hasła. Zostałby wysłany link resetujący."
 
-#: globalPlugins/nvdaCoach/__init__.py:1610
+#: globalPlugins/nvdaCoach/__init__.py:1617
 msgid "NVDA Coach — Choose a Lesson"
 msgstr "NVDA Coach — wybór lekcji"
 
-#: globalPlugins/nvdaCoach/__init__.py:1629
+#: globalPlugins/nvdaCoach/__init__.py:1636
 msgid "Browse lessons and resources below. Right arrow expands a section, Left arrow collapses it. Press Enter or the Open / Start button to activate the selected item. Press F4 for help, F5 for feedback, F6 to toggle sounds, F7 or the Profile button to set your name and instructor."
 msgstr "Poniżej znajdziesz lekcje i materiały. Strzałka w prawo rozwija sekcję, a strzałka w lewo ją zwija. Aby otworzyć wybraną pozycję, naciśnij Enter lub użyj przycisku „Otwórz / rozpocznij”. Naciśnij F4 dwa razy w ciągu pięciu sekund, aby otworzyć pomoc. Tak samo naciśnij F5, aby otworzyć wiadomość e-mail do twórcy. F6 włącza lub wyłącza dźwięki lekcji. Naciśnij F7 lub wybierz przycisk „Profil”, aby podać swoje imię i imię instruktora."
 
-#: globalPlugins/nvdaCoach/__init__.py:1652
+#: globalPlugins/nvdaCoach/__init__.py:1659
 msgid "Introduction / About NVDA Coach"
 msgstr "Wprowadzenie / o NVDA Coach"
 
-#: globalPlugins/nvdaCoach/__init__.py:1658
+#: globalPlugins/nvdaCoach/__init__.py:1665
 msgid "Unknown Category"
 msgstr "Nieznana kategoria"
 
-#: globalPlugins/nvdaCoach/__init__.py:1662
+#: globalPlugins/nvdaCoach/__init__.py:1669
 msgid "{completed} of {total} complete"
 msgstr "Ukończono {completed} z {total}"
 
-#: globalPlugins/nvdaCoach/__init__.py:1666
+#: globalPlugins/nvdaCoach/__init__.py:1673
 msgid "optional"
 msgstr "opcjonalny"
 
-#: globalPlugins/nvdaCoach/__init__.py:1671
+#: globalPlugins/nvdaCoach/__init__.py:1678
 msgid "Untitled"
 msgstr "Bez tytułu"
 
-#: globalPlugins/nvdaCoach/__init__.py:1674
+#: globalPlugins/nvdaCoach/__init__.py:1681
 msgid "[Done]"
 msgstr "[Ukończono]"
 
-#: globalPlugins/nvdaCoach/__init__.py:1684
+#: globalPlugins/nvdaCoach/__init__.py:1691
 msgid "Additional Training and Help"
 msgstr "Dodatkowe szkolenie i pomoc"
 
-#: globalPlugins/nvdaCoach/__init__.py:1696
+#: globalPlugins/nvdaCoach/__init__.py:1703
 msgid "&Open / Start"
 msgstr "&Otwórz / rozpocznij"
 
-#: globalPlugins/nvdaCoach/__init__.py:1698
+#: globalPlugins/nvdaCoach/__init__.py:1705
 msgid "&Profile  (F7)"
 msgstr "&Profil  (F7)"
 
-#: globalPlugins/nvdaCoach/__init__.py:1699
+#: globalPlugins/nvdaCoach/__init__.py:1706
 msgid "Set your name, instructor name, and training center. This information appears on your certificate of completion and personalizes lesson instructions throughout NVDA Coach. You can update your profile at any time."
 msgstr "Możesz podać swoje imię, imię instruktora i nazwę ośrodka szkoleniowego. NVDA Coach wykorzystuje te dane, aby dopasować treść lekcji. Pojawią się też na certyfikacie ukończenia. Profil możesz zmienić w dowolnej chwili."
 
-#: globalPlugins/nvdaCoach/__init__.py:1723
+#: globalPlugins/nvdaCoach/__init__.py:1730
 msgid "Please select an item first."
 msgstr "Najpierw wybierz element."
 
-#: globalPlugins/nvdaCoach/__init__.py:1744
+#: globalPlugins/nvdaCoach/__init__.py:1751
 msgid "Section collapsed. {count} items hidden."
 msgstr "Sekcja zwinięta. Ukryto {count} elementów."
 
-#: globalPlugins/nvdaCoach/__init__.py:1749
+#: globalPlugins/nvdaCoach/__init__.py:1756
 msgid "Section expanded. {count} items available. Use the Down arrow to browse them."
 msgstr "Sekcja rozwinięta. Dostępnych elementów: {count}. Aby je przeglądać, użyj strzałki w dół."
 
-#: globalPlugins/nvdaCoach/__init__.py:1755
+#: globalPlugins/nvdaCoach/__init__.py:1762
 msgid "File"
 msgstr "Plik"
 
-#: globalPlugins/nvdaCoach/__init__.py:1758
+#: globalPlugins/nvdaCoach/__init__.py:1765
 msgid "{label} is not available in this version of NVDA Coach."
 msgstr "{label} nie jest dostępne w tej wersji NVDA Coach."
 
-#: globalPlugins/nvdaCoach/__init__.py:1763
+#: globalPlugins/nvdaCoach/__init__.py:1770
 msgid "Opening {label}."
 msgstr "Otwieranie {label}."
 
-#: globalPlugins/nvdaCoach/__init__.py:1767
+#: globalPlugins/nvdaCoach/__init__.py:1774
 msgid "Could not open {label}. Please check that the add-on is installed correctly."
 msgstr "Nie można otworzyć {label}. Sprawdź, czy dodatek jest poprawnie zainstalowany."
 
-#: globalPlugins/nvdaCoach/__init__.py:1775
+#: globalPlugins/nvdaCoach/__init__.py:1782
 msgid "Opening {url} in your web browser."
 msgstr "Otwieranie {url} w przeglądarce internetowej."
 
-#: globalPlugins/nvdaCoach/__init__.py:1778
+#: globalPlugins/nvdaCoach/__init__.py:1785
 msgid "Could not open the website. Please check your internet connection."
 msgstr "Nie można otworzyć strony. Sprawdź połączenie z internetem."
 
-#: globalPlugins/nvdaCoach/__init__.py:1841
+#: globalPlugins/nvdaCoach/__init__.py:1848
 msgid "&NVDA Coach"
 msgstr "&NVDA Coach"
 
-#: globalPlugins/nvdaCoach/__init__.py:1842
+#: globalPlugins/nvdaCoach/__init__.py:1849
 msgid "Open NVDA Coach lesson picker"
 msgstr "Otwórz wybór lekcji NVDA Coach"
 
-#: globalPlugins/nvdaCoach/__init__.py:1887
+#: globalPlugins/nvdaCoach/__init__.py:1894
 msgid "NVDA Coach. Press Enter or Next Step to continue, or Escape to stop the lesson."
 msgstr "NVDA Coach. Naciśnij Enter albo Następny krok, aby kontynuować, lub Escape, aby zatrzymać lekcję."
 
-#: globalPlugins/nvdaCoach/__init__.py:1894
+#: globalPlugins/nvdaCoach/__init__.py:1901
 msgid "NVDA Coach: No lesson files found. Please check that the lessons folder is in the add-on directory."
 msgstr "NVDA Coach: Nie znaleziono plików lekcji. Sprawdź, czy folder lessons znajduje się w katalogu dodatku."
 
-#: globalPlugins/nvdaCoach/__init__.py:1909
+#: globalPlugins/nvdaCoach/__init__.py:1916
 msgid "Show NVDA Coach window, or open the lesson picker. In Excel this key stays with NVDA, for setting column headers"
 msgstr "Pokaż okno NVDA Coach albo otwórz wybór lekcji"
 
-#: globalPlugins/nvdaCoach/__init__.py:2078
+#: globalPlugins/nvdaCoach/__init__.py:2085
 msgid "No active category. Press NVDA+Shift+C to choose a lesson."
 msgstr "Brak aktywnego rozdziału. Naciśnij NVDA+Shift+C, aby wybrać lekcję."
 
-#: globalPlugins/nvdaCoach/__init__.py:2081
+#: globalPlugins/nvdaCoach/__init__.py:2088
 msgid "You are on the last lesson in this category. Press NVDA+Shift+C to open the lesson picker and continue to the next chapter."
 msgstr "Jesteś na ostatniej lekcji w tej kategorii. Naciśnij NVDA+Shift+C, aby otworzyć wybór lekcji i przejść do następnego rozdziału."
 
-#: globalPlugins/nvdaCoach/__init__.py:2093
+#: globalPlugins/nvdaCoach/__init__.py:2100
 msgid "Moving to: {title}."
 msgstr "Przechodzenie do: {title}."
 
-#: globalPlugins/nvdaCoach/__init__.py:2093
+#: globalPlugins/nvdaCoach/__init__.py:2100
 msgid "next lesson"
 msgstr "następna lekcja"
 
-#: globalPlugins/nvdaCoach/__init__.py:2108
+#: globalPlugins/nvdaCoach/__init__.py:2115
 msgid "You are on the first lesson in this category."
 msgstr "Jesteś na pierwszej lekcji w tej kategorii."
 
-#: globalPlugins/nvdaCoach/__init__.py:2116
+#: globalPlugins/nvdaCoach/__init__.py:2123
 msgid "Going back to: {title}."
 msgstr "Powrót do: {title}."
 
-#: globalPlugins/nvdaCoach/__init__.py:2116
+#: globalPlugins/nvdaCoach/__init__.py:2123
 msgid "previous lesson"
 msgstr "poprzednia lekcja"
 
-#: globalPlugins/nvdaCoach/__init__.py:2135
+#: globalPlugins/nvdaCoach/__init__.py:2142
 msgid "Restarting lesson."
 msgstr "Ponowne uruchamianie lekcji."
 
-#: globalPlugins/nvdaCoach/__init__.py:2150
+#: globalPlugins/nvdaCoach/__init__.py:2157
 msgid "Could not find the Getting Started chapter."
 msgstr "Nie można odnaleźć rozdziału Pierwsze kroki."
 
-#: globalPlugins/nvdaCoach/__init__.py:2182
+#: globalPlugins/nvdaCoach/__init__.py:2189
 msgid "The practice web page could not be opened. Please check that a web browser is installed, then restart this lesson."
 msgstr "Nie udało się otworzyć strony internetowej do ćwiczeń. Sprawdź, czy jest zainstalowana przeglądarka internetowa, a potem uruchom tę lekcję od początku."
 
-#: globalPlugins/nvdaCoach/__init__.py:2292
+#: globalPlugins/nvdaCoach/__init__.py:2299
 msgid "Could not save the certificate. Please check that your Downloads folder is accessible."
 msgstr "Nie można zapisać certyfikatu. Sprawdź, czy folder Pobrane jest dostępny."
 

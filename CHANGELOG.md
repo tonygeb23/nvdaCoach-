@@ -1,5 +1,24 @@
 # NVDA Coach — Changelog
 
+## v1.7.3 (2026-12-24)
+
+### Translations
+- **Arabic, by Ikrami Ahmed (sent by email on 24 December).** A new language, complete on arrival: all 210 interface strings, all 64 lessons in eight chapters, the manual, the practice page, the resources page and the store listing. Committed as it was sent, with Ikrami Ahmed as the author. NVDA Coach is now in ten languages.
+
+### Fixed
+- **The Certificate of Completion is laid out from right to left in Arabic.** Arabic is the first right-to-left language in NVDA Coach, and the certificate page did not state a direction. Every other language is unchanged.
+
+### Credit
+- Ikrami Ahmed is named in the README, the English and Arabic manuals, and the translator line of the Arabic catalogue.
+- TRANSLATING.md now lists who looks after each language and how to reach them.
+
+### Known gap
+- In NVDA's own Arabic interface, Other details and Sort by column in the Add-on Store share one Alt shortcut, so pressing it can land on either. The Arabic lessons teach it for both.
+- Russian, Polish, Spanish and Turkish still lack four lessons added to English in 1.5.4. Students in those languages have 60 lessons, not 64.
+
+### Not verified
+- 1.7.3 has not been run inside NVDA, in Arabic or in English. The automated tests, which run every lesson in every language to the certificate, and the add-on checks pass on the source and on the built package.
+
 ## v1.7.2 (2026-12-02)
 
 ### Translations

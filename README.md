@@ -5,17 +5,25 @@ taught step by step — no videos, no PDFs, no switching windows.
 
 Free. GPL v2. By Tony Gebhard, Assistive Technology Instructor.
 
-**Current version:** 1.7.2
+**Current version:** 1.7.3
 
 ## Install
 
-**[Download NVDA Coach v1.7.2](https://github.com/tonygeb23/nvdaCoach-/releases/download/v1.7.2/nvdaCoach-1.7.2.nvda-addon)**
+**[Download NVDA Coach v1.7.3](https://github.com/tonygeb23/nvdaCoach-/releases/download/v1.7.3/nvdaCoach-1.7.3.nvda-addon)**
 — or get it from the NVDA Add-on Store (Tools → Add-on Store).
 
 Open the `.nvda-addon` file; NVDA installs it and asks you to confirm. Then
 press **NVDA+Shift+C**.
 
 Needs NVDA 2024.1 or later. Tested through 2026.3.1.
+
+## What's new in 1.7.3
+
+NVDA Coach is now in Arabic, its tenth language.
+
+- **Arabic**, by Ikrami Ahmed: the whole interface, all 64 lessons, the
+  manual, the practice page, the resources page and the store listing.
+- **The certificate reads right to left** in Arabic.
 
 ## What's new in 1.7.2
 
@@ -210,12 +218,17 @@ or email [info@tonygebhard.me](mailto:info@tonygebhard.me).
   change that made the practice window titles translatable
 - **keyang556** ([keyang556](https://github.com/keyang556)) — Traditional
   Chinese translation, and its update to all eight chapters in 1.7.2
+- **Ikrami Ahmed** — complete Arabic translation: interface, all 64 lessons,
+  manual, practice page and resources page
 - **Mateo Quintela** — Spanish localization testing and practice text
 - **Chris, Mike, Kevin, Julie, Larry, Jim, McKayla and Skyler** — AT
   specialists, from the April 2026 training sessions
 - **Nash** — feature and lesson requests
 - **Brian**, **Gene**, **Joseph**, and the anonymous community members who wrote
   in with corrections and encouragement
+
+**Want to translate, or correct a translation?** [TRANSLATING.md](TRANSLATING.md)
+lists who looks after each language, how to reach them, and how to add a new one.
 
 ## Contact
 

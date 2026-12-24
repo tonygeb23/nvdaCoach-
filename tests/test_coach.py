@@ -315,6 +315,14 @@ class Certificate(unittest.TestCase):
 		self.assertNotIn("<b>Lovelace", page)
 		self.assertIn("Certificate of Completion", page)
 
+	def test_certificate_direction_follows_the_language(self):
+		for language, direction in (("ar", "rtl"), ("ar_EG", "rtl"), ("en", "ltr"), ("pt_BR", "ltr")):
+			coach, _conf = _loadCoach(language)
+			coach._downloadsFolder = lambda: self.outDir
+			with open(coach._generateCertificate(), encoding="utf-8") as f:
+				page = f.read()
+			self.assertIn('<html lang="%s" dir="%s">' % (language, direction), page)
+
 	def test_real_downloads_folder_exists(self):
 		if not hasattr(self.coach, "_downloadsFolder"):
 			self.skipTest("this build guesses the folder")

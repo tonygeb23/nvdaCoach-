@@ -380,6 +380,11 @@ def _practicePageTitle():
 	return title if len(title) >= 8 else ""
 
 
+# Languages written from right to left. The certificate page states its
+# direction, because a browser does not work it out from lang alone.
+_RTL_LANGUAGES = ("ar", "ckb", "fa", "he", "ur")
+
+
 def _generateCertificate():
 	"""Generate a completion certificate HTML file, save to Downloads, and open it.
 
@@ -391,6 +396,7 @@ def _generateCertificate():
 	center = config.conf["nvdaCoach"].get("trainingCenter", "").strip()
 	date_str = datetime.date.today().strftime("%B %d, %Y")
 	lang = languageHandler.getLanguage() or "en"
+	direction = "rtl" if lang.split("_")[0] in _RTL_LANGUAGES else "ltr"
 
 	# These three are typed by the student, or pre-seeded by a training centre
 	# in a distributed nvda.ini, and they go straight into an HTML file that is
@@ -442,7 +448,7 @@ def _generateCertificate():
 	# raise UnboundLocalError. 1.6.0 shipped that way, so no certificate could
 	# be exported at all.
 	page = """<!DOCTYPE html>
-<html lang="{lang}">
+<html lang="{lang}" dir="{direction}">
 <head>
   <meta charset="utf-8">
   <title>{title} \u2014 NVDA Coach</title>
@@ -484,6 +490,7 @@ def _generateCertificate():
 </body>
 </html>""".format(
 		lang=lang,
+		direction=direction,
 		title=title_text,
 		certifies=certifies,
 		name=name,
